@@ -13,6 +13,8 @@ If the live version is not available or not working properly, you can run the pr
 2. In your terminal inside project folder type `npm install`
 3. In your terminal inside project folder type `npm run dev`
 
+Require ```Node.js ≥ 20.19```
+
 ---
 
 ## 🧠 About
